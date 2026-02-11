@@ -51,7 +51,7 @@ php artisan migrate:refresh --seed
 
 ```shell
 location / { 
-try_files $uri $uri/ /index.php$is_args$query_string; 
+	try_files $uri $uri/ /index.php$is_args$query_string; 
 }
 ```
 
